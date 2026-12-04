@@ -1,4 +1,3 @@
-pas
 ## `$ ./guilleodev.sh`
 
 ```text
@@ -106,6 +105,15 @@ guilleodev@github:~$ python profile.py
 
 <table>
 <tr>
+ <td width="50%" align="center">
+  <a href="https://github.com/guilleodev/dashboard-sismico">
+    <img src="11-dashboard-sismico.png" width="280" alt="Dashboard Sísmico">
+    <br>
+    <b>🗺️ Dashboard Sísmico</b>
+  </a>
+  <br>
+  <sub>Interactive dashboard of 2025 earthquakes using Python, PostgreSQL and Plotly.</sub>
+</td>
 <td width="50%" align="center">
   <a href="https://github.com/guilleodev/observatorio-sismico">
     <img src="01-observatorio-sismico.png" width="280" alt="Observatorio Sísmico">
@@ -115,7 +123,9 @@ guilleodev@github:~$ python profile.py
   <br>
   <sub>Real-time seismic monitoring with Python, Angular and Kafka.</sub>
 </td>
+</tr>
 
+<tr>
 <td width="50%" align="center">
   <a href="https://github.com/guilleodev/rainpredict-machine-learning">
     <img src="02-rainpredict.png" width="280" alt="RainPredict">
@@ -125,9 +135,7 @@ guilleodev@github:~$ python profile.py
   <br>
   <sub>Next-day rainfall prediction using Machine Learning.</sub>
 </td>
-</tr>
 
-<tr>
 <td width="50%" align="center">
   <a href="https://github.com/guilleodev/visualizacion-uso-ia-estudiantes-profesionales">
     <img src="04-ai-usage-visualization.png" width="280" alt="AI Usage Visualization">
@@ -137,7 +145,9 @@ guilleodev@github:~$ python profile.py
   <br>
   <sub>Interactive dashboard exploring AI usage and productivity.</sub>
 </td>
+</tr>
 
+<tr>
 <td width="50%" align="center">
   <a href="https://github.com/guilleodev/Proyecto_Kiro">
     <img src="05-proyecto-kiro-cinetrack.png" width="280" alt="Proyecto Kiro CineTrack">
@@ -147,6 +157,8 @@ guilleodev@github:~$ python profile.py
   <br>
   <sub>Collaborative Django project using Spec-Driven Development.</sub>
 </td>
+
+<td width="50%"></td>
 </tr>
 </table>
 
