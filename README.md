@@ -33,68 +33,43 @@ guilleodev@github:~$ python profile.py
 
 <table>
 <tr>
-<td width="50%" align="center">
+<td width="33%" align="center">
   <a href="https://github.com/guilleodev/malaga-airport-analytics">
-    <img src="03-malaga-airport-analytics.png" width="280" alt="Málaga Airport Analytics">
-    <br>
-    <b>✈️ Málaga Airport Analytics</b>
+    <img src="03-malaga-airport-analytics.png" width="190" alt="Málaga Airport Analytics" title="Exploratory data analysis of real-world aviation data using Python and Pandas.">
+    <br><b>✈️ Málaga Airport Analytics</b>
   </a>
-  <br>
-  <sub>Exploratory data analysis of real-world aviation data using Python and Pandas.</sub>
 </td>
-
-<td width="50%" align="center">
+<td width="33%" align="center">
   <a href="https://github.com/guilleodev/python-practice-lab">
-    <img src="08-python-practice-lab.png" width="280" alt="Python Practice Lab">
-    <br>
-    <b>🐍 Python Practice Lab</b>
+    <img src="08-python-practice-lab.png" width="190" alt="Python Practice Lab" title="Python exercises, challenges and learning experiments.">
+    <br><b>🐍 Python Practice Lab</b>
   </a>
-  <br>
-  <sub>Python exercises, challenges and learning experiments.</sub>
 </td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
+<td width="33%" align="center">
   <a href="https://guilleodev.netlify.app">
-    <img src="06-mi-portfolio.png" width="280" alt="Mi Portfolio">
-    <br>
-    <b>🌐 Mi Portfolio</b>
+    <img src="06-mi-portfolio.png" width="190" alt="Mi Portfolio" title="Interactive developer portfolio with a terminal-inspired design.">
+    <br><b>🌐 Mi Portfolio</b>
   </a>
-  <br>
-  <sub>Interactive developer portfolio with a terminal-inspired design.</sub>
-</td>
-
-<td width="50%" align="center">
-  <a href="https://github.com/guilleodev/PokemonAscensoDevLogs">
-    <img src="07-pokemon-ascenso-devlogs.png" width="280" alt="Pokémon Ascenso DevLogs">
-    <br>
-    <b>🎮 Pokémon Ascenso DevLogs</b>
-  </a>
-  <br>
-  <sub>Web development diary documenting a Pokémon-inspired videogame.</sub>
 </td>
 </tr>
-
 <tr>
-<td width="50%" align="center">
-  <a href="https://github.com/guilleodev/steamProfile">
-    <img src="09-steamprofile.png" width="280" alt="Steam Profile">
-    <br>
-    <b>🎯 Steam Profile</b>
+<td width="33%" align="center">
+  <a href="https://github.com/guilleodev/PokemonAscensoDevLogs">
+    <img src="07-pokemon-ascenso-devlogs.png" width="190" alt="Pokémon Ascenso DevLogs" title="Web development diary documenting a Pokémon-inspired videogame.">
+    <br><b>🎮 Pokémon Ascenso DevLogs</b>
   </a>
-  <br>
-  <sub>Web application for exploring Steam profiles and player statistics.</sub>
 </td>
-
-<td width="50%" align="center">
-  <a href="https://github.com/guilleodev/safe-routes-malaga-showcase">
-    <img src="10-safe-routes.png" width="280" alt="Steam Profile">
-    <br>
-    <b>🏆 Safe Routes</b>
+<td width="33%" align="center">
+  <a href="https://github.com/guilleodev/steamProfile">
+    <img src="09-steamprofile.png" width="190" alt="Steam Profile" title="Web application for exploring Steam profiles and player statistics.">
+    <br><b>🎯 Steam Profile</b>
   </a>
-  <br>
-  <sub>La ruta con más luz para volver a casa de noche. Primer premio Impact Makers 2026.</sub>
+</td>
+<td width="33%" align="center">
+  <a href="https://github.com/guilleodev/safe-routes-malaga-showcase">
+    <img src="10-safe-routes.png" width="190" alt="Safe Routes" title="La ruta con más luz para volver a casa de noche. Primer premio Impact Makers 2026.">
+    <br><b>🏆 Safe Routes</b>
+  </a>
 </td>
 </tr>
 </table>
@@ -105,60 +80,44 @@ guilleodev@github:~$ python profile.py
 
 <table>
 <tr>
- <td width="50%" align="center">
+<td width="33%" align="center">
+  <a href="https://github.com/guilleodev/ares-1">
+    <img src="12-ares-1.png" width="190" alt="ARES-1" title="On-board AI for a Mars base: RAG assistant with sourced answers, emergency protocols and voice, using Open WebUI.">
+    <br><b>🔴 ARES-1</b>
+  </a>
+</td>
+<td width="33%" align="center">
   <a href="https://github.com/guilleodev/dashboard-sismico">
-    <img src="11-dashboard-sismico.png" width="280" alt="Dashboard Sísmico">
-    <br>
-    <b>🗺️ Dashboard Sísmico</b>
+    <img src="11-dashboard-sismico.png" width="190" alt="Dashboard Sísmico" title="Interactive dashboard of 2025 earthquakes using Python, PostgreSQL and Plotly.">
+    <br><b>🗺️ Dashboard Sísmico</b>
   </a>
-  <br>
-  <sub>Interactive dashboard of 2025 earthquakes using Python, PostgreSQL and Plotly.</sub>
 </td>
-<td width="50%" align="center">
+<td width="33%" align="center">
   <a href="https://github.com/guilleodev/observatorio-sismico">
-    <img src="01-observatorio-sismico.png" width="280" alt="Observatorio Sísmico">
-    <br>
-    <b>🌍 Observatorio Sísmico</b>
+    <img src="01-observatorio-sismico.png" width="190" alt="Observatorio Sísmico" title="Real-time seismic monitoring with Python, Angular and Kafka.">
+    <br><b>🌍 Observatorio Sísmico</b>
   </a>
-  <br>
-  <sub>Real-time seismic monitoring with Python, Angular and Kafka.</sub>
 </td>
 </tr>
-
 <tr>
-<td width="50%" align="center">
+<td width="33%" align="center">
   <a href="https://github.com/guilleodev/rainpredict-machine-learning">
-    <img src="02-rainpredict.png" width="280" alt="RainPredict">
-    <br>
-    <b>🌧️ RainPredict</b>
+    <img src="02-rainpredict.png" width="190" alt="RainPredict" title="Next-day rainfall prediction using Machine Learning.">
+    <br><b>🌧️ RainPredict</b>
   </a>
-  <br>
-  <sub>Next-day rainfall prediction using Machine Learning.</sub>
 </td>
-
-<td width="50%" align="center">
+<td width="33%" align="center">
   <a href="https://github.com/guilleodev/visualizacion-uso-ia-estudiantes-profesionales">
-    <img src="04-ai-usage-visualization.png" width="280" alt="AI Usage Visualization">
-    <br>
-    <b>📊 AI Usage Visualization</b>
+    <img src="04-ai-usage-visualization.png" width="190" alt="AI Usage Visualization" title="Interactive dashboard exploring AI usage and productivity.">
+    <br><b>📊 AI Usage Visualization</b>
   </a>
-  <br>
-  <sub>Interactive dashboard exploring AI usage and productivity.</sub>
 </td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
+<td width="33%" align="center">
   <a href="https://github.com/guilleodev/Proyecto_Kiro">
-    <img src="05-proyecto-kiro-cinetrack.png" width="280" alt="Proyecto Kiro CineTrack">
-    <br>
-    <b>🎬 Proyecto Kiro · CineTrack</b>
+    <img src="05-proyecto-kiro-cinetrack.png" width="190" alt="Proyecto Kiro CineTrack" title="Collaborative Django project using Spec-Driven Development.">
+    <br><b>🎬 Proyecto Kiro · CineTrack</b>
   </a>
-  <br>
-  <sub>Collaborative Django project using Spec-Driven Development.</sub>
 </td>
-
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -186,6 +145,10 @@ $ translate about_me.md --lang es
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="43" height="43" alt="Matplotlib" title="Matplotlib"/>
   &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="43" height="43" alt="Jupyter" title="Jupyter"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="43" height="43" alt="AWS" title="AWS"/>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/databricks/FF3621" width="43" height="43" alt="Databricks" title="Databricks"/>
 </p>
 
 **Web Development**
