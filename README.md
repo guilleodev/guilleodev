@@ -72,6 +72,16 @@ guilleodev@github:~$ python profile.py
   </a>
 </td>
 </tr>
+<tr>
+<td width="33%" align="center">
+  <a href="https://github.com/guilleodev/staylake-malaga">
+    <img src="https://raw.githubusercontent.com/guilleodev/staylake-malaga/main/capturas/dashboard_mercado.png" width="190" alt="StayLake Málaga" title="Tourist-accommodation data platform on Databricks: Medallion architecture in Unity Catalog, AI/BI dashboard, MLflow Random Forest price model (MAE €49.50, R² 0.648) served on an endpoint, Spanish Genie space and a 3D map of Málaga. 9,505 listings · 3.47M calendar days (Inside Airbnb).">
+    <br><b>🏠 StayLake Málaga</b>
+  </a>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 ## `$ ls ~/projects/academic/`
