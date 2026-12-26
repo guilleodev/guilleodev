@@ -129,6 +129,16 @@ guilleodev@github:~$ python profile.py
   </a>
 </td>
 </tr>
+<tr>
+<td width="33%" align="center">
+  <a href="https://github.com/guilleodev/fuzzy-cookies">
+    <img src="https://raw.githubusercontent.com/guilleodev/fuzzy-cookies/main/docs/readme/portada.png" width="190" alt="Fuzzy Cookies" title="Fuzzy expert system in FuzzyCLIPS that controls oven temperature from cookie colour using Mamdani inference.">
+    <br><b>🍪 Fuzzy Cookies</b>
+  </a>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 ## `$ cat about_me.md`
