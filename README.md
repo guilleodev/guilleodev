@@ -166,9 +166,9 @@ $ translate about_me.md --lang es
   &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="43" height="43" alt="Jupyter" title="Jupyter"/>
   &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="43" height="43" alt="AWS" title="AWS"/>
+  <a href="https://www.credly.com/go/ogQHQBj6FdmHTLgLViHNNg" title="AWS Educate Introduction to Cloud 101"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="43" height="43" alt="AWS" title="AWS"/></a>
   &nbsp;
-  <img src="https://cdn.simpleicons.org/databricks/FF3621" width="43" height="43" alt="Databricks" title="Databricks"/>
+  <a href="https://credentials.databricks.com/e77447b6-65d0-446e-adc0-bb36f6d26019" title="Academy Accreditation - Databricks Fundamentals"><img src="https://cdn.simpleicons.org/databricks/FF3621" width="43" height="43" alt="Databricks" title="Databricks"/></a>
 </p>
 
 **Web Development**
