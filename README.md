@@ -24,6 +24,7 @@ guilleodev@github:~$ python profile.py
   <b>01.</b>  PORTFOLIO   <a href="https://guilleodev.netlify.app">guilleodev.netlify.app ↗</a>
   <b>02.</b>  LINKEDIN    <a href="https://www.linkedin.com/in/guillermo-redondo-camacho">guillermo-redondo-camacho ↗</a>
   <b>03.</b>  EMAIL       <a href="mailto:guillerc18@gmail.com">guillerc18@gmail.com ↗</a>
+  <b>04.</b>  CV          <a href="https://guilleodev-cv.netlify.app/">guilleodev-cv.netlify.app ↗</a>
   ──────────────────────────────────────────────
 </pre>
 
