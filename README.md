@@ -16,6 +16,7 @@ guilleodev@github:~$ python profile.py
   Background Web Development
   Studying   Artificial Intelligence & Big Data
   Focus      Python · Data Analytics · Web Development
+  Learning   Databricks · AWS · Agentes de IA
   Status     Building, learning, improving...
 ```
 
